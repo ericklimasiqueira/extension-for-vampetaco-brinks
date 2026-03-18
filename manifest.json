@@ -1,0 +1,24 @@
+{
+  "name": "Tua Hora Chegou",
+  "description": "É Leo você achou que ia passar despercebido, mas teu pai sou eu!",
+  "version": "1.0",
+  "manifest_version": 3,
+  "host_permissions": ["<all_urls>"],  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+    "content_scripts": [
+    {
+        "js": ["content.js"],
+        "matches": ["<all_urls>"],
+        "run_at": "document_end"
+    }
+    ],
+  "web_accessible_resources": [
+    {
+      "resources": ["vampe.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

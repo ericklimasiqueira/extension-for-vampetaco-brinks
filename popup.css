@@ -1,0 +1,8 @@
+.popup_style {
+    display: flex;
+    font-size: medium;
+    color: red;
+    justify-content: center;
+    align-items: center;
+    white-space: nowrap;
+}
